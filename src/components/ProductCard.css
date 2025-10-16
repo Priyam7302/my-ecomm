@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Main card */
+.product-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    /* stack image, title, bottom row vertically */
+    justify-content: space-between;
+    /* push bottom row to bottom */
+    height: 350px;
+    /* fixed height for all cards */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Product image */
+.product-image {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+
+/* Product title */
+.product-title {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+    height: 40px;
+    /* fix height to align cards */
+    overflow: hidden;
+    /* cut off long titles */
+    text-align: center;
+}
+
+/* Bottom row: price + button */
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    /* price left, button right */
+    align-items: center;
+    margin-top: auto;
+    /* sticks at bottom */
+}
+
+/* Price */
+.product-price {
+    font-size: 17px;
+    font-weight: bold;
+    color: #007bff;
+    margin: 0;
+}
+
+/* Add to Cart button */
+.add-to-cart {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.add-to-cart:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}

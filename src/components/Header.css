@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Header container */
+.header {
+    display: flex;
+    justify-content: space-between;
+    /* logo left, nav right */
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #1f2937;
+    /* dark gray/blue */
+    color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Logo */
+.header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f59e0b;
+    /* golden/orange accent */
+    margin: 0;
+}
+
+/* Navigation menu */
+.header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    /* spacing between menu items */
+    margin: 0;
+    padding: 0;
+}
+
+.header ul li {
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+    font-weight: 500;
+}
+
+.header ul li:hover {
+    color: #f59e0b;
+    /* hover color */
+    transform: scale(1.1);
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+    }
+
+    .header ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+}
